@@ -11,8 +11,8 @@ public class UserTest {
     @Test
     public void createUser_UserHasBVN_Test() {
         User user = new User("Hybrid");
-        assertNotNull(user.getBVN());
-    }
+        assertNotNull(user.getBVN());        assertEquals(11, user.getBVN().length());
+        assertTrue(user.getBVN().matches("\\d{11}"));    }
 
     @Test
     public void createTwoUser_UserHasUniqueBVN_Test() {

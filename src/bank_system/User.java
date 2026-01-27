@@ -21,7 +21,7 @@ public class User {
        return UUID.randomUUID()
                 .toString()
                 .replaceAll("[^0-9]", "")
-                .substring(0, 6);
+                .substring(0, 11);
     }
 
     public void addAccount(Account account) {
